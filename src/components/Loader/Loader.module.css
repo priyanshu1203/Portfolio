@@ -1,0 +1,42 @@
+.loaderContainer {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: #030303;
+  color: var(--accent-blue);
+  z-index: 99999;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+.counter {
+  font-size: clamp(80px, 20vw, 250px);
+  font-family: var(--font-display);
+  font-weight: 800;
+  line-height: 1;
+  text-shadow: 0 0 60px rgba(0, 240, 255, 0.8);
+  margin-bottom: 20px;
+}
+
+.presents {
+  font-size: clamp(1rem, 2vw, 1.5rem);
+  letter-spacing: 8px;
+  text-transform: uppercase;
+  color: var(--accent-purple);
+  text-shadow: 0 0 30px rgba(138, 43, 226, 0.8);
+}
+
+.progressBar {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  height: 8px;
+  background: linear-gradient(90deg, var(--accent-blue), var(--accent-purple), var(--accent-green));
+  box-shadow: 0 0 20px rgba(0, 240, 255, 0.8);
+  transition: width 0.1s ease-out;
+}

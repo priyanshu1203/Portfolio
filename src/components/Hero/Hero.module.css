@@ -1,0 +1,106 @@
+.hero {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  padding-top: 80px; /* offset for navbar */
+}
+
+.heroContainer {
+  position: relative;
+  z-index: 10;
+  width: 100%;
+}
+
+.content {
+  max-width: 800px;
+}
+
+.greeting {
+  color: var(--accent-blue);
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  margin-bottom: 20px;
+  font-weight: 500;
+  letter-spacing: 1px;
+}
+
+.name {
+  font-size: clamp(40px, 8vw, 80px);
+  color: var(--text-main);
+  line-height: 1.1;
+  margin-bottom: 15px;
+  text-shadow: 0 0 30px rgba(0, 240, 255, 0.5);
+}
+
+.role {
+  font-size: clamp(20px, 4vw, 40px);
+  color: var(--text-muted);
+  line-height: 1.2;
+  margin-bottom: 30px;
+  font-family: var(--font-display);
+}
+
+.description {
+  font-size: 1.1rem;
+  color: var(--text-muted);
+  max-width: 550px;
+  line-height: 1.6;
+  margin-bottom: 50px;
+}
+
+.primaryBtn {
+  display: inline-block;
+  padding: 1rem 2rem;
+  background-color: transparent;
+  color: var(--accent-blue);
+  border: 1px solid var(--accent-blue);
+  border-radius: 4px;
+  font-family: var(--font-display);
+  font-size: 1rem;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.primaryBtn:hover {
+  background-color: rgba(0, 240, 255, 0.1);
+}
+
+.orb {
+  position: absolute;
+  width: 35vw;
+  height: 35vw;
+  min-width: 300px;
+  min-height: 300px;
+  border-radius: 50%;
+  filter: blur(120px);
+  opacity: 0.15;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.scrollIndicator {
+  position: absolute;
+  bottom: 40px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: var(--text-muted);
+  gap: 10px;
+}
+
+.scrollText {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-weight: 600;
+}
+
+.scrollIcon {
+  font-size: 1.5rem;
+  color: var(--accent-blue);
+}
