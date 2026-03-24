@@ -1,7 +1,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import styles from './Contact.module.css';
-import { FiGithub, FiLinkedin, FiTwitter, FiMail } from 'react-icons/fi';
+import { FiGithub, FiLinkedin, FiInstagram, FiMail } from 'react-icons/fi';
 
 const Contact = () => {
   return (
@@ -56,10 +56,10 @@ const Contact = () => {
           </form>
 
           <div className={styles.socials}>
-            <a href="#" aria-label="GitHub"><FiGithub /></a>
-            <a href="#" aria-label="LinkedIn"><FiLinkedin /></a>
-            <a href="#" aria-label="Twitter"><FiTwitter /></a>
-            <a href="#" aria-label="Mail"><FiMail /></a>
+            <a href="https://github.com/priyanshu1203" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><FiGithub /></a>
+            <a href="https://www.linkedin.com/in/priyanshu-yadav12/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><FiLinkedin /></a>
+            <a href="https://www.instagram.com/iampriyanshuyadav_12/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><FiInstagram /></a>
+            <a href="mailto:py1028691@gmail.com"><FiMail /></a>
           </div>
         </motion.div>
       </div>
